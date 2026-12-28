@@ -163,6 +163,13 @@ Edit CSS variables in `src/index.css`:
 
 Adjust Framer Motion variants in `src/App.tsx` or animation durations in CSS.
 
+## 📚 Guide Pages
+
+The guides sent by Instagram DM live at `/promote`, `/review`, `/app` and so on, with a list at `/guides`. `npm run build` turns them into plain HTML files; the React app is not involved.
+
+- **Edit a guide:** change `guides/content/<name>.md`
+- **Add a guide:** add `guides/content/<name>.md` and one line in `guides/guides.ts`
+
 ## 🔧 Performance Optimizations
 
 - ✅ Vite for fast builds and HMR
